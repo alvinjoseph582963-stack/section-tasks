@@ -1,0 +1,200 @@
+<!-- Q1 -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Club Registration</title>
+</head>
+<body>
+
+    <h1>College Club Registration Form</h1>
+
+    <form action="#" method="post">
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required>
+        <br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+        <br><br>
+
+        <label for="department">Department:</label>
+        <select id="department" name="department" required>
+            <option value="">Select Department</option>
+            <option value="computer-science">Computer Science</option>
+            <option value="commerce">Commerce</option>
+            <option value="mechanical">Mechanical</option>
+            <option value="electronics">Electronics</option>
+        </select>
+        <br><br>
+
+        <p>Year of Study:</p>
+
+        <input type="radio" id="year1" name="year" value="1st Year" required>
+        <label for="year1">1st Year</label>
+
+        <input type="radio" id="year2" name="year" value="2nd Year">
+        <label for="year2">2nd Year</label>
+
+        <input type="radio" id="year3" name="year" value="3rd Year">
+        <label for="year3">3rd Year</label>
+        <br><br>
+
+        <p>Clubs Interested In:</p>
+
+        <input type="checkbox" id="coding" name="clubs" value="Coding">
+        <label for="coding">Coding Club</label>
+        <br>
+
+        <input type="checkbox" id="sports" name="clubs" value="Sports">
+        <label for="sports">Sports Club</label>
+        <br>
+
+        <input type="checkbox" id="music" name="clubs" value="Music">
+        <label for="music">Music Club</label>
+        <br>
+
+        <input type="checkbox" id="arts" name="clubs" value="Arts">
+        <label for="arts">Arts Club</label>
+        <br><br>
+
+        <label for="reason">Why do you want to join?</label>
+        <br>
+        <textarea id="reason" name="reason" rows="5" cols="35" required></textarea>
+        <br><br>
+
+        <button type="submit">Submit Registration</button>
+
+    </form>
+
+</body>
+</html>
+
+<!-- Q2 -->
+<!-- Task 1 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Feedback Form</title>
+</head>
+<body>
+
+    <h1>Student Feedback Form</h1>
+    <p>share your feedback of the class.</p>
+
+    <form action="#" method="post">
+
+        <label for="name">Student Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="subject">Subject:</label>
+        <select id="subject" name="subject" required>
+            <option value="">Select Subject</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+            <option value="python">Python</option>
+        </select>
+        <br><br>
+
+        <p>How was the class?</p>
+
+        <input type="radio" id="excellent" name="class-rating" value="Excellent" required>
+        <label for="excellent">Excellent</label>
+        <br>
+
+        <input type="radio" id="good" name="class-rating" value="Good">
+        <label for="good">Good</label>
+        <br>
+
+        <input type="radio" id="average" name="class-rating" value="Average">
+        <label for="average">Average</label>
+        <br>
+
+        <input type="radio" id="poor" name="class-rating" value="Poor">
+        <label for="poor">Poor</label>
+        <br><br>
+
+        <p>Topics You Enjoyed:</p>
+
+        <input type="checkbox" id="headings" name="topics" value="HTML Headings">
+        <label for="headings">HTML Headings</label>
+        <br>
+
+        <input type="checkbox" id="forms" name="topics" value="HTML Forms">
+        <label for="forms">HTML Forms</label>
+        <br>
+
+        <input type="checkbox" id="tables" name="topics" value="HTML Tables">
+        <label for="tables">HTML Tables</label>
+        <br>
+
+        <input type="checkbox" id="links" name="topics" value="HTML Links">
+        <label for="links">HTML Links</label>
+        <br><br>
+
+        <label for="suggestions">Suggestions:</label>
+        <br>
+        <textarea id="suggestions" name="suggestions" rows="5" cols="35" placeholder="Write your suggestions here..."></textarea>
+        <br><br>
+
+        <button type="submit">Submit Feedback</button>
+
+    </form>
+
+</body>
+</html>
+
+<!-- Task 2 -->
+
+
+<form>
+
+    <label for="student">Student Name:</label>
+    <input type="text" id="student" name="student" required>
+    <br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+    <br><br>
+
+    <label for="department">Department:</label>
+    <select id="department" name="department" required>
+        <option value="">Select Department</option>
+        <option value="computer-science">Computer Science</option>
+        <option value="mechanical">Mechanical</option>
+    </select>
+    <br><br>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+<!-- Q3 -->
+
+placeholder:Displays a hint
+required:Makes the field compulsory
+readonly:Prevents editing
+disabled:Disables the field
+min:Sets the minimum value
+max:Sets the maximum value
+maxlength:Limits characters
+autocomplete:Suggests previously entered information
