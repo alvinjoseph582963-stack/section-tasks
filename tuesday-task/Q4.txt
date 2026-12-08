@@ -1,0 +1,11 @@
+1. A blog post with 10 photos where you want smaller files on phones to save mobile data.
+
+<img> with srcset and sizes.
+
+the browser pick the right image size for each screen, which helps websites load faster and uses less mobile data.
+
+2. A wide homepage banner that looks too cramped on a phone and needs a closer crop.
+
+<picture> with <source> and <img>
+
+show a differently cropped image on smaller screens so the banner looks better
