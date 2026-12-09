@@ -1,0 +1,9 @@
+Choose the matching <track> kind (captions, subtitles, or descriptions) for: 
+(1) a viewer needing dialogue plus sound cues - captions  
+(2) a viewer needing translated spoken dialogue, - subtitles
+(3) a screen-reader user needing visual action described. - descriptions
+
+
+2. What extra attribute is typically required for autoplay?
+
+Browsers usually need the muted attribute to allow a video to play automatically.
