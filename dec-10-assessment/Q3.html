@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wayanad Tourism</title>
+</head>
+<body>
+
+    <h1>Explore Wayanad</h1>
+
+    <section>
+        <h2>Destination Images</h2>
+        <img
+            src="asset/wayanad-400.jpg"
+            srcset="asset/wayanad-400.jpg 400w,
+                    asset/wayanad-800.jpg 800w,
+                    asset/wayanad-1200.jpg 1200w"
+            sizes="(max-width: 600px) 100vw, 50vw"
+            alt="Beautiful green mountains and a beautifull sun rise"
+        >
+        <picture>
+            <source
+                media="(max-width: 600px)"
+                srcset="asset/waterfall-mobile.jpg">
+
+            <source
+                media="(min-width: 601px)"
+                srcset="asset/waterfall-desktop.jpg">
+
+            <img
+                src="asset/waterfall.jpg "
+                alt="A beautiful waterfall surrounded by green forests in Wayanad">
+        </picture>
+
+    </section>
+
+ <section>
+        <h2>Wayanad Audio</h2>
+        <audio controls preload="metadata">
+            <source src="asset/waterfall.mp3" type="audio/mpeg">
+            <source src="asset/waterfall.ogg" type="audio/ogg">
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+
+    <section>
+        <h2>Wayanad Video</h2>
+
+        <video width="640" height="360" controls
+               poster="asset/wayanad-poster.jpg"
+               preload="metadata">
+
+            <source src="asset/wayanad-vedio.mp4" type="video/mp4">
+            <source src="asset/wayanad-vedio.webm" type="video/webm">
+
+            <track src="asset/captions.vtt"
+                   kind="captions"
+                   srclang="en"
+                   label="English"
+                   default>
+
+            Your browser does not support the video element.
+        </video>
+    </section>
+
+</body>
+</html>
+
+

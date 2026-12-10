@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Enquiry Form</title>
+</head>
+<body>
+
+    <h1>Travel Enquiry Form</h1>
+
+    <form action="#" method="post">
+
+        <label for="full name">Name:</label>
+        <input type="text" id="name" name="full name" required>
+        <br><br>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required>
+        <br><br>
+
+        <label for="travellers">Number of Travellers:</label>
+        <input type="number" id="travellers" name="travellers" min="1" required>
+        <br><br>
+
+        <label for="date">Preferred Travel Date:</label>
+        <input type="date" id="date" name="date" required>
+        <br><br>
+
+        <label for="destination">Select Destination:</label>
+        <select id="destination" name="destination" required>
+            <option value="">Choose Destination</option>
+            <option value="wayanad">Wayanad</option>
+            <option value="munnar">Munnar</option>
+            <option value="goa">Goa</option>
+            <option value="ooty">Ooty</option>
+            <option value="others">Others</option>
+        </select>
+        <br><br>
+
+        <label for="requirements">Additional Requirements:</label>
+        <textarea id="requirements" name="requirements" rows="5" cols="30"></textarea>
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+
+    </form>
+
+</body>
+</html>
