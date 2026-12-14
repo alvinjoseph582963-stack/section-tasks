@@ -1,0 +1,30 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.game-card {
+    box-sizing: border-box;
+    width: 250px;
+    padding: 20px;
+    margin: 15px;
+    border: 2px solid black;
+    border-radius: 12px;
+    background-color: white;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.game-card:hover {
+    border-color: blue;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}

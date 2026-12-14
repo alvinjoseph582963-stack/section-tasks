@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 2;
+    background-color: black;
+    color: greenyellow;
+    margin: 0;
+}
+
+header {
+    background-color:blue;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    color: #f4d35e;
+    margin-bottom: 5px;
+}
+
+header p {
+    margin: 0;
+}
+
+
+nav {
+    background-color: yellowgreen;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: red;
+}
+
+
+main {
+    padding: 25px;
+}
+
+h2 {
+    color:white;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
