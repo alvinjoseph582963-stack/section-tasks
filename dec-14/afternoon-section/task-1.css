@@ -1,0 +1,73 @@
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    background-color: black;
+    color: white;
+    margin: 0;
+}
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    color: yellow;
+    margin-bottom: 5px;
+}
+
+nav {
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+main {
+    padding: 25px;
+}
+
+h2 {
+    color: skyblue;
+    margin-bottom: 20px;
+}
+
+.movie {
+    background-color: blue;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.movie h3 {
+    color: yellow;
+    margin-bottom: 5px;
+}
+
+.movie p {
+    color: black;
+    margin: 0;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
