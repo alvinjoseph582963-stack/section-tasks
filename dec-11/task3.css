@@ -1,0 +1,27 @@
+
+h2 {
+    color: #1e40af;
+    font-size: 24px;
+}
+
+p {
+    font-size: 16px;
+    color: greenyellow;
+}
+
+.badge {
+    background-color: #dbeafe;
+    color: blue;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+#profile-card {
+    width: 300px;
+    background-color: black;
+    border: 2px solid #2563eb;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+}
