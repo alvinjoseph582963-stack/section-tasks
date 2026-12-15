@@ -1,0 +1,26 @@
+
+.container {
+    display: flex;
+    gap: 10px;
+}
+
+.box {
+    padding: 40px;
+    text-align: center;
+    color: white;
+}
+
+.box1 {
+    background-color: red;
+    flex: 1;
+}
+
+.box2 {
+    background-color: royalblue;
+    flex: 2;
+}
+
+.box3 {
+    background-color: green;
+    flex: 1 1 200px;
+}

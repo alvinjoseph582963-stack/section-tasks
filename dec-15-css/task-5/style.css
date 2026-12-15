@@ -1,0 +1,35 @@
+
+.container {
+    display: flex;
+    height: 300px;
+    align-items: center;
+    gap: 20px;
+    background-color: #eeeeee;
+}
+
+.box {
+    width: 100px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+.box1 {
+    background-color: red;
+    align-self: flex-start;
+}
+
+.box2 {
+    background-color: royalblue;
+    align-self: flex-end;
+}
+
+.box3 {
+    background-color: green;
+    align-self: stretch;
+}
+
+.box4 {
+    background-color: yellow;
+    align-self: center;
+}
